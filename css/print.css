@@ -1,0 +1,12 @@
+@page { size: A4; margin: 15mm; }
+html, body { background: #fff !important; color: #000 !important; color-scheme: light; }
+body > :not(main), main > :not(#guia), #guia button, #guia .icon-tile, #guia .section-head p { display: none !important; }
+#guia, #guia .wrap, .guide-layout, .guide-body { width: auto; margin: 0; padding: 0; display: block; background: #fff !important; border: 0; box-shadow: none; color: #000; }
+#guia .section-head h2 { font-size: 23pt; margin: 0 0 3mm; }
+.print-only { display: block !important; margin-bottom: 5mm; font-size: 9pt; }
+.guide-body { font-size: 12pt; line-height: 1.48; }
+.guide-body h3 { font-size: 14pt; }
+.guide-body > div { break-inside: avoid; }
+.guide-body a { color: #000; }
+.guide-checks { list-style: none; padding-left: 0 !important; }
+.guide-checks li::before { content: '□'; margin-right: .4em; }
