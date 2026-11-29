@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aprenda a reconhecer golpes digitais, proteger seus dados e reagir a fraudes com o Conecta Seguro, projeto de extensão do Centro Universitário Módulo.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Conecta Seguro | Segurança digital no dia a dia">
+  <meta property="og:description" content="Reconheça golpes digitais, proteja suas informações e saiba como agir. Projeto de extensão do Centro Universitário Módulo.">
+  <meta name="theme-color" content="#0a1429">
+  <title>Conecta Seguro | Segurança digital no dia a dia</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/site.css">
+  <link rel="stylesheet" href="./css/print.css" media="print">
+  <script src="./js/theme.js"></script>
+  <script src="./js/content.js" defer></script>
+  <script src="./js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#principal">Pular para o conteúdo</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#inicio"><img src="./assets/favicon.svg" width="35" height="35" alt=""><span>Conecta<span class="brand-accent"> Seguro</span></span></a>
+      <nav id="menu" class="site-nav" aria-label="Navegação principal">
+        <a href="#inicio" aria-current="location">Início</a><a href="#golpes">Golpes digitais</a><a href="#prevencao">Como se proteger</a><a href="#vitima">Fui vítima</a><a href="#quiz">Quiz</a><a href="#pesquisa">Nossa pesquisa</a><a href="#sobre">Sobre nós</a>
+      </nav>
+      <div class="top-actions">
+        <button type="button" class="icon-button" id="theme-button" aria-label="Tema escuro" aria-pressed="false" hidden><span data-icon="moon"></span></button>
+        <a class="button button-small header-quiz" href="#quiz">Teste seus conhecimentos</a>
+        <button type="button" class="icon-button menu-button" id="menu-button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu" hidden><span data-icon="menu"></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="principal" tabindex="-1">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="hero-tag"><span data-icon="shield"></span> Educação em segurança digital</p>
+          <h1 id="hero-title">Sua segurança digital começa com <span>conhecimento.</span></h1>
+          <p class="hero-description">Aprenda a identificar golpes digitais, proteger suas informações e navegar na internet com mais confiança.</p>
+          <div class="actions"><a class="button" href="#prevencao"><span data-icon="shield-check"></span> Aprenda a se proteger</a><a class="button button-hero-secondary" href="#quiz"><span data-icon="play"></span> Teste seus conhecimentos</a></div>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-art" src="./assets/escudo.jpg" width="900" height="900" alt="Escudo azul luminoso com um cadeado ao centro" fetchpriority="high">
+          <a class="hero-help" href="#vitima"><span class="icon-tile coral"><span data-icon="alert"></span></span><span><strong>Suspeita de um golpe?</strong><small>Veja o que fazer agora</small></span><span class="help-chevron" data-icon="chevron-right"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pathways" aria-labelledby="pilares-title">
+      <div class="wrap">
+        <div class="section-head centered"><h2 id="pilares-title">Segurança digital no dia a dia</h2><p>Aprenda a perceber os sinais de alerta e a tomar decisões mais seguras.</p></div>
+        <div class="path-grid">
+          <a class="path-card" href="#golpes"><span class="icon-tile blue"><span data-icon="scan"></span></span><span><strong>Reconhecer</strong><small>Identifique os sinais dos golpes mais comuns.</small></span><span class="path-chevron" data-icon="chevron-right"></span></a>
+          <a class="path-card" href="#prevencao"><span class="icon-tile teal"><span data-icon="lock"></span></span><span><strong>Proteger</strong><small>Adote hábitos que ajudam a proteger seus dados.</small></span><span class="path-chevron" data-icon="chevron-right"></span></a>
+          <a class="path-card" href="#vitima"><span class="icon-tile coral"><span data-icon="life"></span></span><span><strong>Reagir</strong><small>Saiba o que fazer se cair em um golpe.</small></span><span class="path-chevron" data-icon="chevron-right"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface" id="golpes" aria-labelledby="golpes-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="golpes-title">Golpes digitais mais comuns</h2><p>Veja como cada golpe aparece no dia a dia, quais sinais observar e como agir.</p></div>
+        <div class="scam-grid" id="scam-grid"></div>
+        <noscript><p>Ative o JavaScript para consultar os detalhes dos golpes. As orientações de prevenção e emergência estão disponíveis abaixo.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section" id="simulacoes" aria-labelledby="sim-title">
+      <div class="wrap practice-layout">
+        <div class="section-head"><span class="icon-tile teal"><span data-icon="chat"></span></span><h2 id="sim-title">Você identificaria este golpe?</h2><p>Observe a situação, escolha o que faria e descubra quais sinais merecem atenção.</p><p class="note">As situações são fictícias e foram criadas para fins educativos.</p></div>
+        <div id="sim-app" class="interactive" aria-labelledby="sim-title"><noscript><p>Ative o JavaScript para praticar com as simulações.</p></noscript></div>
+      </div>
+    </section>
+
+    <section class="section surface" id="prevencao" aria-labelledby="prevencao-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="prevencao-title">Como se proteger</h2><p>Marque as práticas que você já usa e escolha um hábito para colocar em dia.</p></div>
+        <div class="prevention-layout">
+          <div class="checklist card">
+            <div class="check-header"><h3>Checklist de segurança digital</h3><span id="check-count" class="fraction" aria-live="polite">0 de 11 hábitos</span></div>
+            <progress id="check-progress" value="0" max="11" aria-label="Hábitos marcados"></progress>
+            <div id="check-items">
+              <label><input type="checkbox"><span><strong>Uso senhas longas e únicas</strong><small>Crie uma senha diferente para cada conta. Uma frase longa é mais fácil de lembrar.</small></span></label>
+              <label><input type="checkbox"><span><strong>Uso um gerenciador de senhas</strong><small>Guarde as senhas em um gerenciador confiável e proteja a senha principal.</small></span></label>
+              <label><input type="checkbox"><span><strong>Ativo a verificação em duas etapas</strong><small>Adicione uma segunda confirmação às contas e mantenha os códigos de recuperação em local seguro.</small></span></label>
+              <label><input type="checkbox"><span><strong>Confiro o endereço antes de abrir um link</strong><small>Na dúvida, entre pelo aplicativo oficial ou digite o endereço que você conhece.</small></span></label>
+              <label><input type="checkbox"><span><strong>Protejo meus dados pessoais</strong><small>Confirme quem pede a informação e compartilhe só o necessário. Guarde senhas e códigos para você.</small></span></label>
+              <label><input type="checkbox"><span><strong>Mantenho o aparelho e os aplicativos atualizados</strong><small>Ative atualizações automáticas sempre que possível.</small></span></label>
+              <label><input type="checkbox"><span><strong>Baixo aplicativos nas lojas oficiais</strong><small>Confira quem publicou o aplicativo e revise as permissões antes de instalar.</small></span></label>
+              <label><input type="checkbox"><span><strong>Uso os recursos de segurança do meu banco</strong><small>Ative alertas de movimentação e revise os limites de pagamentos e transferências.</small></span></label>
+              <label><input type="checkbox"><span><strong>Confirmo a identidade de quem me procura</strong><small>Ligue para o número que já tinha salvo antes de enviar dinheiro, dados ou documentos.</small></span></label>
+              <label><input type="checkbox"><span><strong>Reviso o que publico nas redes sociais</strong><small>Limite quem pode ver suas informações e evite publicar documentos, endereço ou detalhes da rotina.</small></span></label>
+              <label><input type="checkbox"><span><strong>Procuro os canais oficiais de atendimento</strong><small>Use o contato do aplicativo, do cartão ou do site oficial que você abriu por conta própria.</small></span></label>
+            </div>
+            <p class="note">O progresso mostra os hábitos que você marcou. Use o checklist como lembrete de prevenção.</p>
+          </div>
+          <aside class="habit-tip card"><span class="icon-tile blue"><span data-icon="key"></span></span><h3>Comece pelo seu e-mail</h3><p>Muitas contas usam seu e-mail para recuperar o acesso. Proteja-o com uma senha exclusiva e ative a verificação em duas etapas.</p><div class="habit-links"><a class="text-link" href="#guia">Abrir o guia para impressão</a><a class="text-link" href="https://cartilha.cert.br/">Consultar a Cartilha do CERT.br</a></div></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section emergency" id="vitima" aria-labelledby="vitima-title">
+      <div class="wrap">
+        <div class="section-head"><span class="icon-tile coral"><span data-icon="life"></span></span><h2 id="vitima-title">Fui vítima de um golpe. E agora?</h2><p>Interrompa o contato. Se houve movimentação financeira ou exposição de dados bancários, procure seu banco imediatamente pelo canal oficial.</p></div>
+        <div class="emergency-layout">
+          <ol class="steps">
+            <li><span class="step-number" aria-hidden="true"></span><strong>Interrompa o contato.</strong> Pare de responder, encerre a ligação e evite novos pagamentos.</li>
+            <li><span class="step-number" aria-hidden="true"></span><strong>Fale com o banco, se necessário.</strong> Abra o aplicativo oficial ou use o telefone indicado no cartão. Informe o ocorrido e peça a contestação ou o bloqueio que se aplicar.</li>
+            <li><span class="step-number" aria-hidden="true"></span><strong>Se o golpe envolveu Pix, conteste a transação.</strong> Procure a opção de contestação no app ou solicite orientação ao banco sobre o Mecanismo Especial de Devolução (MED).</li>
+            <li><span class="step-number" aria-hidden="true"></span><strong>Guarde as evidências.</strong> Preserve conversas, números, datas, comprovantes e protocolos.</li>
+            <li><span class="step-number" aria-hidden="true"></span><strong>Troque as senhas comprometidas.</strong> Use um aparelho confiável e altere também as senhas que eram repetidas em outros serviços.</li>
+            <li><span class="step-number" aria-hidden="true"></span><strong>Encerre sessões desconhecidas.</strong> Revise os aparelhos conectados e remova os acessos que você não reconhece.</li>
+            <li><span class="step-number" aria-hidden="true"></span><strong>Ative a verificação em duas etapas.</strong> Confira se o e-mail e o telefone de recuperação ainda são seus.</li>
+            <li><span class="step-number" aria-hidden="true"></span><strong>Avise seus contatos, se a conta foi invadida.</strong> Use outro canal para alertá-los sobre mensagens enviadas em seu nome.</li>
+            <li><span class="step-number" aria-hidden="true"></span><strong>Registre boletim de ocorrência, quando cabível.</strong> Procure a Polícia Civil ou o serviço oficial de registro pela internet no seu estado.</li>
+          </ol>
+          <aside class="emergency-tip card"><span class="icon-tile coral"><span data-icon="wallet"></span></span><h3>O golpe envolveu Pix?</h3><p>Comunique a fraude ao banco o quanto antes. O MED permite solicitar a devolução em casos elegíveis, e a recuperação do dinheiro não é garantida.</p><a class="text-link" href="https://www.bcb.gov.br/meubc/faqs/p/vitima-fez-um-pix-e-caiu-em-um-golpe">Veja as orientações do Banco Central</a></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz" aria-labelledby="quiz-title">
+      <div class="wrap practice-layout">
+        <div class="section-head"><span class="icon-tile cyan-dark"><span data-icon="spark"></span></span><h2 id="quiz-title">Teste seus conhecimentos</h2><p>Responda 10 perguntas sobre situações do dia a dia e receba uma explicação após cada resposta.</p><p class="note">Você pode refazer o quiz quando quiser.</p></div>
+        <div id="quiz-app" class="interactive" aria-labelledby="quiz-title"><noscript><p>Ative o JavaScript para responder ao quiz.</p></noscript></div>
+      </div>
+    </section>
+
+    <section class="section surface" id="pesquisa" aria-labelledby="pesquisa-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="pesquisa-title">Nossa pesquisa</h2><p>Em 2026, o grupo aplicou presencialmente um questionário no Google Forms a 16 participantes. As respostas orientaram o conteúdo desta plataforma e as atividades presenciais do projeto.</p></div>
+        <div class="stat-grid">
+          <article class="card stat"><span class="icon-tile blue"><span data-icon="users"></span></span><strong>16</strong><p>participantes no diagnóstico</p></article>
+          <article class="card stat"><span class="icon-tile teal"><span data-icon="scan"></span></span><strong>68,8%</strong><p>receberam tentativas de golpes digitais</p></article>
+          <article class="card stat"><span class="icon-tile coral"><span data-icon="life"></span></span><strong>75%</strong><p>não sabem plenamente como agir diante de um golpe</p></article>
+        </div>
+        <div class="charts">
+          <figure class="card chart"><figcaption>Experiência com golpes</figcaption>
+            <div class="bar-row"><span>Receberam tentativas de golpes digitais</span><strong>68,8%</strong><div class="bar" aria-hidden="true"><span style="--value:68.8%"></span></div></div>
+            <div class="bar-row"><span>Já foram vítimas de golpes digitais</span><strong>50%</strong><div class="bar" aria-hidden="true"><span style="--value:50%"></span></div></div>
+            <div class="bar-row"><span>Não sabem identificar links suspeitos ou têm dificuldade</span><strong>50%</strong><div class="bar" aria-hidden="true"><span style="--value:50%"></span></div></div>
+            <div class="bar-row"><span>Não sabem plenamente como agir diante de um golpe</span><strong>75%</strong><div class="bar" aria-hidden="true"><span style="--value:75%"></span></div></div>
+          </figure>
+          <figure class="card chart"><figcaption>Hábitos de proteção</figcaption>
+            <div class="bar-row"><span>Desconhecem a autenticação em dois fatores</span><strong>43,8%</strong><div class="bar" aria-hidden="true"><span style="--value:43.8%"></span></div></div>
+            <div class="bar-row"><span>Reutilizam senhas, pelo menos em algumas situações</span><strong>50%</strong><div class="bar" aria-hidden="true"><span style="--value:50%"></span></div></div>
+            <div class="bar-row"><span>Usam autenticação em dois fatores</span><strong>31,3%</strong><div class="bar" aria-hidden="true"><span style="--value:31.3%"></span></div></div>
+            <div class="bar-row"><span>Sempre verificam a origem das mensagens e dos links</span><strong>31,3%</strong><div class="bar" aria-hidden="true"><span style="--value:31.3%"></span></div></div>
+          </figure>
+          <figure class="card chart"><figcaption>Interesse em um site educativo</figcaption>
+            <div class="bar-row"><span>Demonstraram interesse direto em acessar</span><strong>18,8%</strong><div class="bar" aria-hidden="true"><span style="--value:18.8%"></span></div></div>
+            <div class="bar-row"><span>Não demonstraram interesse em acessar</span><strong>50%</strong><div class="bar" aria-hidden="true"><span style="--value:50%"></span></div></div>
+            <div class="bar-row"><span>Responderam que talvez acessariam</span><strong>31,3%</strong><div class="bar" aria-hidden="true"><span style="--value:31.3%"></span></div></div>
+          </figure>
+        </div>
+        <p class="note survey-note">Os resultados descrevem somente as respostas dos 16 participantes. Os percentuais foram arredondados.</p>
+      </div>
+    </section>
+
+    <section class="section" id="guia" aria-labelledby="guia-title">
+      <div class="wrap">
+        <div class="guide-layout card">
+          <div class="section-head"><span class="icon-tile blue"><span data-icon="file"></span></span><h2 id="guia-title">Guia rápido de segurança digital</h2><p>Leve os principais cuidados para casa ou compartilhe com alguém que precisa de ajuda.</p><button class="button" type="button" id="print-button"><span data-icon="printer"></span> Imprimir ou salvar em PDF</button></div>
+          <article class="guide-body" id="print-guide" aria-label="Conteúdo do guia">
+            <p class="print-only">Conecta Seguro · Centro Universitário Módulo · ADS · IE_2_G15_ · 2026</p>
+            <div><h3>Antes de agir</h3><ul class="guide-checks"><li>Confirme a origem do pedido em outro canal.</li><li>Confira o nome do destinatário antes de pagar.</li><li>Abra o aplicativo ou site oficial por conta própria.</li></ul></div>
+            <div><h3>Golpes mais comuns</h3><ul><li><strong>Phishing</strong> usa mensagens enganosas para obter dados.</li><li><strong>Falso Pix e boleto falso</strong> desviam pagamentos ou simulam uma transferência.</li><li><strong>Falsa central e WhatsApp</strong> exploram a confiança para pedir dinheiro ou códigos.</li><li><strong>Lojas, vagas e ofertas falsas</strong> atraem com preços baixos ou promessas de renda.</li></ul></div>
+            <div><h3>Proteja suas contas</h3><ul class="guide-checks"><li>Use senhas longas e diferentes.</li><li>Ative a verificação em duas etapas.</li><li>Mantenha os aplicativos atualizados.</li></ul></div>
+            <div><h3>Se cair em um golpe</h3><ol><li>Encerre o contato. Se houve fraude financeira, avise o banco pelo canal oficial e conteste o Pix, se for o caso.</li><li>Guarde as evidências. Troque senhas e encerre sessões desconhecidas.</li><li>Avise seus contatos se a conta foi invadida. Registre boletim de ocorrência quando cabível.</li></ol></div>
+            <p class="guide-sources">Fontes: <a href="https://cartilha.cert.br/">cartilha.cert.br</a> e <a href="https://www.bcb.gov.br/golpes">bcb.gov.br/golpes</a>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface" id="sobre" aria-labelledby="sobre-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="sobre-title">Sobre o projeto</h2><p>O Conecta Seguro faz parte do projeto de extensão <strong>Conscientização sobre Golpes Digitais: Segurança e Cidadania no Ambiente Virtual</strong>. A equipe aplicou conhecimentos de Análise e Desenvolvimento de Sistemas para apoiar a inclusão e a educação digital na comunidade.</p></div>
+        <div class="about-grid">
+          <article class="card about-card"><span class="icon-tile blue"><span data-icon="school"></span></span><h3>Identificação acadêmica</h3><dl><div><dt>Instituição</dt><dd>Centro Universitário Módulo</dd></div><div><dt>Curso</dt><dd>Análise e Desenvolvimento de Sistemas</dd></div><div><dt>Grupo</dt><dd>IE_2_G15_</dd></div><div><dt>Eixo extensionista</dt><dd>Inovação e Sustentabilidade</dd></div><div><dt>Ano</dt><dd>2026</dd></div></dl></article>
+          <article class="card about-card"><span class="icon-tile teal"><span data-icon="users"></span></span><h3>Integrantes</h3><ul class="team"><li>Pedro Nascimento Puertas</li><li>Eduardo Ferreira Cabral</li><li>Karine dos Santos Amorim</li><li>Carlos Daniel Felix</li><li>Felipe Bueno Rozani</li><li>Kauã Felix de Amorim</li><li>Júlia Santos Souza</li></ul></article>
+        </div>
+        <h3 class="ods-title">Objetivos de Desenvolvimento Sustentável</h3>
+        <div class="ods-grid"><article class="card ods"><strong class="ods-mark ods-four">ODS 4</strong><div><h4>Educação de Qualidade</h4><p>O projeto ensina práticas para usar a tecnologia de forma segura e consciente.</p><a class="text-link" href="https://brasil.un.org/pt-br/sdgs/4">Consultar o ODS 4</a></div></article><article class="card ods"><strong class="ods-mark ods-ten">ODS 10</strong><div><h4>Redução das Desigualdades</h4><p>As orientações gratuitas atendem pessoas com diferentes níveis de familiaridade com a tecnologia.</p><a class="text-link" href="https://brasil.un.org/pt-br/sdgs/10">Consultar o ODS 10</a></div></article></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="referencias">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><a class="brand" href="#inicio"><img src="./assets/favicon.svg" width="35" height="35" alt=""><span>Conecta<span class="brand-accent"> Seguro</span></span></a><p>Centro Universitário Módulo<br>Análise e Desenvolvimento de Sistemas<br>Grupo IE_2_G15_ · 2026</p></div>
+        <nav aria-label="Atalhos no rodapé"><h2>Explore o site</h2><a href="#golpes">Golpes digitais</a><a href="#simulacoes">Simulações</a><a href="#vitima">Fui vítima</a><a href="#quiz">Quiz</a><a href="#pesquisa">Nossa pesquisa</a><a href="#guia">Guia para impressão</a></nav>
+        <div class="source-links"><h2>Referências institucionais</h2><a href="https://cartilha.cert.br/">CERT.br · Cartilha de segurança</a><a href="https://www.bcb.gov.br/golpes">Banco Central · Golpes</a><a href="https://www.bcb.gov.br/estabilidadefinanceira/pix-seguranca">Banco Central · Segurança no Pix</a><a href="https://portal.febraban.org.br/AntiFraude/">FEBRABAN · Antifraudes</a><a href="https://internetsegura.br/">Internet Segura</a><a href="https://cetic.br/">Cetic.br</a><a href="https://brasil.un.org/pt-br/sdgs/4">ONU Brasil · ODS 4</a><a href="https://brasil.un.org/pt-br/sdgs/10">ONU Brasil · ODS 10</a></div>
+      </div>
+      <p class="footer-note">Plataforma educativa desenvolvida como parte de um projeto de extensão universitária. Os conteúdos possuem finalidade informativa e não substituem orientações das instituições responsáveis.</p>
+    </div>
+  </footer>
+</body>
+</html>
